@@ -11,6 +11,7 @@ public static class ArraySelector
 
     private static int[] ListSelector(int[] list1, int[] list2, int[] select)
     {
+        var list3 = new[] { 1};
         return [];
     }
 }
